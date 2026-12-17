@@ -1,6 +1,8 @@
 # BCYDS website (test version)
 
-A single static page: `index.html` plus `images/` and `video/`. No build step. Open `index.html` in a browser, or upload the folder to any static host. Hosting and domain come later.
+A single static page: `index.html` plus `images/`, `video/`, `robots.txt` and `sitemap.xml`. No build step. Open `index.html` in a browser, or upload the folder to any static host.
+
+**Domain: https://bcyds.ca** (canonical address, link-preview tags, sitemap and robots.txt already point to it). Hosting is still to choose: any static host with free HTTPS works, for example Cloudflare Pages, Netlify or GitHub Pages. Point the domain's DNS at the host, turn on HTTPS, and redirect `www.bcyds.ca` to `bcyds.ca`.
 
 ## Content
 Focus: consulting and support for B.C. kids, families and schools, including students with ADHD, autism and other needs. Robotics and hands-on STEAM are the activities. Sections: hero with video, What we do, Hands-on STEAM, promise line, Getting started, Partners, Get in touch.

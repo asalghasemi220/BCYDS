@@ -91,6 +91,7 @@ html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; backgrou
   <img id="logo8" src="../website/images/brand/logo-full.png" style="position:absolute; left:270px; top:96px; width:360px">
   <img id="pilot8" src="../brand/mascot/pilot-cheer.svg" style="position:absolute; left:700px; top:110px; height:360px">
   <div id="cta8" style="position:absolute; left:50%; top:520px; transform: translateX(-50%); background: var(--blue); color: #fff; font-weight: 800; font-size: 34px; letter-spacing: -.02em; padding: 22px 46px; border-radius: 999px; white-space: nowrap">Get in touch</div>
+  <p id="url8" style="position:absolute; left:0; right:0; top:618px; margin:0; text-align:center; color: var(--navy); font-weight: 800; font-size: 34px; letter-spacing: .02em">bcyds.ca</p>
 </div>
 
 <script>
@@ -115,6 +116,7 @@ window.renderAt = function (t) {
   const l8 = ease((t - 28.5) / .9); $('logo8').style.opacity = l8; $('logo8').style.transform = `scale(${.94 + .06 * l8})`;
   const p8 = ease((t - 28.9) / .8); $('pilot8').style.opacity = p8; $('pilot8').style.transform = `translateY(${(1 - p8) * 60 - Math.abs(Math.sin(t * 4)) * 10}px)`;
   $('cta8').dataset.base = 'translateX(-50%)'; rise($('cta8'), ease((t - 29.4) / .8), 20);
+  rise($('url8'), ease((t - 29.9) / .8), 16);
 };
 renderAt(0);
 </script>

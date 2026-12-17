@@ -12,12 +12,14 @@ Everything needed to open the society's accounts and post for the first month. V
 | `story-hello.png` | First story ("Hi, I'm Pilot!") | 1080 × 1920 |
 | `cover-facebook.png` | Facebook page cover | 1640 × 624 |
 | `cover-linkedin.png` | LinkedIn page cover (text sits right of the logo overlap area) | 1584 × 396 |
+| `og-image.png` | Link preview image when bcyds.ca is shared (also in `website/images/og-image.jpg`) | 1200 × 630 |
+| `apple-touch-icon.png` | iPhone home-screen icon for bcyds.ca (also in `website/images/brand/`) | 180 × 180 |
 
 `grid-preview.jpg` shows how the profile grid looks after all nine posts. To change any design, edit `templates.html` and run `node render.js` (needs `npm install` in `../video-source` once, for the font).
 
 ## Before you open accounts
 1. **Name.** The society name is provisional. Either wait for approval, or reserve the handles now and rename later (Instagram, Facebook and LinkedIn all allow renaming).
-2. **Shared email.** Create a society email (for example a new Gmail or, later, an address on your domain). Never use a personal email or phone as the only login.
+2. **Shared email.** Create a society email on the domain (for example `hello@bcyds.ca`, once email is set up for bcyds.ca). Never use a personal email or phone as the only login.
 3. **Two admins.** At least two board-approved people should have admin access, so the society never loses its accounts.
 4. **Password manager and two-factor authentication** on every account.
 
@@ -34,7 +36,7 @@ Consulting & support for kids, families and schools
 Hands-on robotics + STEAM
 B.C. not-for-profit
 ```
-Name field: `BC Youth Discovery Society` · Category: Nonprofit organization · Link: website once live.
+Name field: `BC Youth Discovery Society` · Category: Nonprofit organization · Link: `https://bcyds.ca`
 
 **Facebook** (short description)
 > BC Youth Discovery Society is a B.C. not-for-profit helping kids thrive. We offer consulting and support for kids, families and schools, including students with ADHD, autism and other needs, plus hands-on robotics and STEAM.
@@ -53,12 +55,12 @@ Name field: `BC Youth Discovery Society` · Category: Nonprofit organization · 
 
 **Facebook page**
 1. From Meta Business Suite, create a Page named "BC Youth Discovery Society", category Nonprofit Organization.
-2. Profile `avatar-logo.png`, cover `cover-facebook.png`, the short description, the society email.
+2. Profile `avatar-logo.png`, cover `cover-facebook.png`, the short description, website `https://bcyds.ca`, the society email.
 3. Link the Instagram account to the Page in Business Suite so you can schedule posts for both.
 
 **LinkedIn page** (for schools, partners and funders)
 1. An admin signs in with their own LinkedIn profile → For Business → Create a Company Page → Company → Nonprofit.
-2. Logo `avatar-logo.png`, cover `cover-linkedin.png`, the tagline, and the boilerplate from the brand guide as "About".
+2. Logo `avatar-logo.png`, cover `cover-linkedin.png`, the tagline, website `https://bcyds.ca`, and the boilerplate from the brand guide as "About".
 
 Optional later: YouTube (upload the intro video), TikTok only once there is a clear plan for safe, consented video content.
 
@@ -99,7 +101,7 @@ Post them in this order, so post 9 sits top-left of the grid. A good rhythm is t
 > *(Tag the partners only after they approve the post.)*
 
 **9 · post-09-get-started**
-> Getting started is simple: 1. Reach out. 2. We listen. 3. We grow together. Send us a message or tap the link in our bio. 💙
+> Getting started is simple: 1. Reach out. 2. We listen. 3. We grow together. Send us a message or visit bcyds.ca (link in bio). 💙
 > #BCYouthDiscovery #HelpingBCKidsThrive #BCkids
 
 ## After launch: content plan

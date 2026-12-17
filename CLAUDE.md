@@ -2,7 +2,7 @@
 
 ## Who we are
 - BC Youth Discovery Society: a B.C. not-for-profit helping B.C. kids thrive (tagline: "Helping B.C. kids thrive.").
-- Society name is provisional (not yet approved). Inquiry email, domain and hosting are still to come.
+- Website domain: **bcyds.ca** (secured Dec 2026). Society name is still provisional. Inquiry email (on bcyds.ca) and hosting are still to come.
 - Main focus: helping B.C. kids thrive through consulting and support for kids, families and schools, including students with ADHD, autism and other needs. Robotics is a key hands-on activity, alongside STEAM (science, technology, engineering, arts, math). Outcomes: kids discover new interests, solve problems and work together.
 - Wording care: do not describe services as psychology, therapy, counselling, assessment or diagnosis unless a registered professional delivers them; use "consulting" and "support".
 - Collaborators (mention small, not as the headline): Kavosh AI and Robotics Academy (robotics instructors and kits); Paradise Life Academy (inclusion consulting, including intake interviews for students with special needs such as ADHD and autism). The society coordinates visits; schools book directly with the society.
