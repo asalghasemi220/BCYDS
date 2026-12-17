@@ -22,7 +22,7 @@
 - Never store student, family, roster, medical, media-consent or screening records here. No personal contact details in this repo.
 - Only make public claims that are substantiated and approved by the society.
 - Prices: no society fee card exists yet. Kavosh's historical quotes are not society prices.
-- Don't build the website yet (as of Nov 20, 2026).
+- This repository is **public**. The mini-hub portal (v9 handoff and later: `server.mjs`, staging, tests) belongs in a private, Society-owned repository; never commit portal code, rosters or child photos here.
 - Don't send anything externally on the society's behalf without explicit approval.
 
 ## Open foundations (needed before first booking)
