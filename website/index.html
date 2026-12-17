@@ -51,6 +51,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 16px); }
 body { margin: 0; background: var(--white); color: var(--ink); font: 500 1.0625rem/1.55 var(--font); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
 img, video { max-width: 100%; display: block; }
@@ -227,7 +228,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .email code { font: 700 1.02rem/1.3 var(--font); color: #fff; user-select: all; overflow-wrap: anywhere; }
 .status { display: block; min-height: 1.4em; margin-top: .8rem; font-size: .88rem; color: var(--sky); }
 .cta-pilot { width: 132px; height: 132px; margin: 0 auto 1.4rem; border-radius: 50%; background: var(--ice); display: grid; place-items: center; }
-.cta-pilot img { width: 96px; height: auto; margin-top: 8px; }
+.cta-pilot img { width: 92px; height: auto; margin-top: 4px; }
 .footer .pilot-head { width: 34px; height: 34px; border-radius: 50%; background: var(--ice); padding: 3px; }
 
 /* ---------- Footer ---------- */
@@ -268,7 +269,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
-      <img class="mascot" src="images/mascot/pilot-wave.svg" width="270" height="320" alt="Pilot, our robot mascot, waving hello">
+      <img class="mascot" src="images/mascot/pilot-wave.svg" width="300" height="384" alt="Pilot, our robot mascot, waving hello">
       <span class="pill"><i></i>B.C. not-for-profit</span>
       <h1 id="hero-title">Helping B.C. kids <span>thrive.</span></h1>
       <p class="sub">Consulting and support for kids, families and schools, with hands-on robotics and STEAM.</p>
@@ -377,12 +378,11 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
       <div class="cta">
-        <div class="cta-pilot"><img src="images/mascot/pilot-cheer.svg" width="280" height="320" alt="Pilot cheering"></div>
+        <div class="cta-pilot"><img src="images/mascot/pilot-cheer.svg" width="300" height="384" alt="Pilot cheering"></div>
         <h2 id="contact-title">Get in touch.</h2>
         <p>Tell us about your child, class or school, and how we can help.</p>
-        <!-- TODO: replace with the society's email once it is set up. -->
         <div class="email">
-          <code id="inquiry-email">[society email]</code>
+          <code id="inquiry-email">hello@bcyds.ca</code>
           <button class="btn btn-sm" type="button" id="copy-email">Copy</button>
         </div>
         <span class="status" id="copy-status" role="status" aria-live="polite"></span>
