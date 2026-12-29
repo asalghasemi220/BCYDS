@@ -2,7 +2,7 @@
 
 ## Who we are
 - BC Youth Discovery Society: a B.C. not-for-profit helping B.C. kids thrive (tagline: "Helping B.C. kids thrive.").
-- Website domain: **bcyds.ca** (DNS at GoDaddy). Email and CRM: Zoho (contact `hello@bcyds.ca`; portal sender `portal@bcyds.ca`). Website hosting: GitHub Pages from this repo (`website/`), see `website/GO-LIVE.md`. Society name is still provisional. Photo and partner-logo consent confirmed (Dec 2026).
+- Website domain: **bcyds.ca** (DNS at GoDaddy). Email and CRM: Zoho (contact `info@bcyds.ca`; portal sender `portal@bcyds.ca`). Website hosting: GitHub Pages from this repo (`website/`), see `website/GO-LIVE.md`. Society name is still provisional. Photo and partner-logo consent confirmed (Dec 2026).
 - Main focus: supporting children, and helping schools and educational organizations that are looking for programs find the right programs and learning materials. Consulting and support for kids, families and schools, including students with ADHD, autism and other needs. Robotics and STEAM (science, technology, engineering, arts, math) are examples of programs the society connects schools with, not the headline. Outcomes: kids discover new interests, solve problems and work together.
 - Wording care: do not describe services as psychology, therapy, counselling, assessment or diagnosis unless a registered professional delivers them; use "consulting" and "support".
 - Collaborators (mention small, not as the headline): Kavosh AI and Robotics Academy (robotics instructors and kits); Paradise Life Academy (inclusion consulting, including intake interviews for students with special needs such as ADHD and autism). The society coordinates visits; schools book directly with the society.

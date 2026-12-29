@@ -27,6 +27,6 @@ Photo consent (the child in `cat-mask.jpg` and the people in `robotics-team.jpg`
 - [ ] Partner logos: add `images/partners/kavosh.png` and `images/partners/paradise.png` and swap them in where the comments in `index.html` say.
 - [ ] Confirm both partners approve how they are named and described, and that Kavosh is happy with the team photo.
 - [ ] Society name is provisional. It is in the logo files, the video, `<title>`, alt text and the copyright line.
-- [x] Contact email: `hello@bcyds.ca` (create this mailbox in Zoho before launch).
+- [x] Contact email: `info@bcyds.ca` (create this mailbox in Zoho before launch).
 - [ ] Only describe services as psychology, therapy, counselling or assessment if a registered professional delivers them.
 - [ ] Domain and a social sharing image. Vector logo files from the designer.

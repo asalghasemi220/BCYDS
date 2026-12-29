@@ -19,7 +19,7 @@ Everything needed to open the society's accounts and post for the first month. V
 
 ## Before you open accounts
 1. **Name.** The society name is provisional. Either wait for approval, or reserve the handles now and rename later (Instagram, Facebook and LinkedIn all allow renaming).
-2. **Shared email.** Use the society's Zoho mailbox `hello@bcyds.ca` (not a personal email) as the login and contact email. Never use a personal email or phone as the only login.
+2. **Shared email.** Use the society's Zoho mailbox `info@bcyds.ca` (not a personal email) as the login and contact email. Never use a personal email or phone as the only login.
 3. **Two admins.** At least two board-approved people should have admin access, so the society never loses its accounts.
 4. **Password manager and two-factor authentication** on every account.
 

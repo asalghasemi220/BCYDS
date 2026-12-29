@@ -33,15 +33,15 @@ In Zoho Mail **Admin Console → Domains → bcyds.ca**, Zoho shows the exact va
 | MX | @ | mx3.zoho.com | 50 |
 | TXT | @ | `v=spf1 include:zohomail.com ~all` | |
 | TXT | `<selector>._domainkey` | DKIM key from Zoho (Email Authentication → DKIM) | |
-| TXT | _dmarc | `v=DMARC1; p=none; rua=mailto:hello@bcyds.ca` | |
+| TXT | _dmarc | `v=DMARC1; p=none; rua=mailto:info@bcyds.ca` | |
 
 - Delete GoDaddy's own MX records first, if any.
 - Keep **one** SPF record. If another service (for example Zoho CRM campaigns or a newsletter tool) needs sending rights later, add its `include:` to the same record.
 - After 2–4 weeks with no problems in the DMARC reports, change `p=none` to `p=quarantine`.
-- Create the mailboxes `hello@bcyds.ca` (public contact) and `portal@bcyds.ca` (portal emails; needs a plan with SMTP access and an app-specific password).
+- Create the mailboxes `info@bcyds.ca` (public contact) and `portal@bcyds.ca` (portal emails; needs a plan with SMTP access and an app-specific password).
 
 ## 4. Before launch
-- [ ] `hello@bcyds.ca` receives mail (send a test from a personal account).
+- [ ] `info@bcyds.ca` receives mail (send a test from a personal account).
 - [ ] Photo consents and partner approvals on file (confirmed Dec 2026).
 - [ ] Society name approved, or accept the provisional name on the live site.
 - [ ] Open https://bcyds.ca on a phone and a computer; share the link once to check the preview image.
