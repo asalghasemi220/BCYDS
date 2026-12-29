@@ -6,7 +6,7 @@ Hosting: **GitHub Pages** from this repository's `website/` folder (free, HTTPS 
 1. GitHub → this repository → **Settings → Pages** → Source: **GitHub Actions**.
 2. Same page → **Custom domain**: `bcyds.ca` → Save. Tick **Enforce HTTPS** once it becomes available (after DNS works, up to a few hours).
 3. Recommended: GitHub → your profile **Settings → Pages → Add a domain** → `bcyds.ca`. GitHub shows a `TXT` record to add (name starts with `_github-pages-challenge-`). This stops anyone else from claiming the domain on GitHub.
-4. The "Publish website" workflow deploys on every change to `website/`.
+4. The "Publish website" workflow deploys on every change to `website/`. **It is switched off until launch** (Dec 29, 2026: nothing goes live without the society's go-ahead). At launch, turn it back on: GitHub → this repository → **Actions → Publish website → Enable workflow**, then **Run workflow**.
 
 ## 2. GoDaddy: website records
 GoDaddy → My Products → **bcyds.ca → DNS**. First delete GoDaddy's default **A record "Parked"** for `@` and any domain forwarding. Then add:

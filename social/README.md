@@ -80,7 +80,7 @@ Post them in this order, so post 9 sits top-left of the grid. A good rhythm is t
 > #BCYouthDiscovery #FamilySupport #BCEducation #EveryChild
 
 **4 · post-04-belong**
-> Every child belongs. We support students with ADHD, autism and other needs, with our partner Paradise Life Academy.
+> Every child belongs. We support students with ADHD, autism and other needs.
 > #BCYouthDiscovery #InclusiveEducation #Neurodiversity #EveryChildBelongs
 
 **5 · post-05-built-in-class**
@@ -96,9 +96,9 @@ Post them in this order, so post 9 sits top-left of the grid. A good rhythm is t
 > #BCYouthDiscovery #KidsRobotics #CreativeKids #LearnByDoing
 
 **8 · post-08-partners**
-> Better together. Thank you to our partners: Kavosh AI and Robotics Academy for robotics instruction and kits, and Paradise Life Academy for consulting and intake interviews for students with special needs.
+> Better together. Thank you to our partner, Kavosh AI and Robotics Academy, for robotics instruction and kits.
 > #BCYouthDiscovery #Partnership #BCEducation
-> *(Tag the partners only after they approve the post.)*
+> *(Tag Kavosh only after they approve the post.)*
 
 **9 · post-09-get-started**
 > Getting started is simple: 1. Reach out. 2. We listen. 3. We grow together. Send us a message or visit bcyds.ca (link in bio). 💙
