@@ -9,7 +9,8 @@ cd video-source
 npm install
 node render.js full          # writes frames/00000.jpg ... frames/00959.jpg
 ffmpeg -y -framerate 30 -i frames/%05d.jpg -c:v libx264 -preset slow -crf 23 -pix_fmt yuv420p -movflags +faststart -an ../website/video/bcyds-intro.mp4
-ffmpeg -y -i frames/00195.jpg -q:v 3 ../website/video/poster.jpg
+ffmpeg -y -framerate 30 -i frames/%05d.jpg -c:v libvpx-vp9 -b:v 0 -crf 38 -row-mt 1 -pix_fmt yuv420p -an ../website/video/bcyds-intro.webm
+ffmpeg -y -i frames/00585.jpg -q:v 3 ../website/video/poster.jpg   # the "right program" scene
 rm -rf frames
 ```
 

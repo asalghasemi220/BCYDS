@@ -2,23 +2,23 @@
 
 A single static page: `index.html` plus `images/`, `video/`, `robots.txt` and `sitemap.xml`. No build step. Open `index.html` in a browser, or upload the folder to any static host.
 
-**Domain: https://bcyds.ca** (canonical address, link-preview tags, sitemap and robots.txt already point to it). Hosting is still to choose: any static host with free HTTPS works, for example Cloudflare Pages, Netlify or GitHub Pages. Point the domain's DNS at the host, turn on HTTPS, and redirect `www.bcyds.ca` to `bcyds.ca`.
+**Domain: https://bcyds.ca** (canonical address, link-preview tags, sitemap and robots.txt already point to it). Hosting: GitHub Pages from this folder, with DNS at GoDaddy. Steps: [GO-LIVE.md](GO-LIVE.md).
 
 ## Content
-Focus: consulting and support for B.C. kids, families and schools, including students with ADHD, autism and other needs. Robotics and hands-on STEAM are the activities. Sections: hero with video, What we do, Hands-on STEAM, promise line, Getting started, Partners, Get in touch.
+Focus: supporting children, and helping schools and educational organizations find the right programs and learning materials, including support for students with ADHD, autism and other needs. Hands-on STEAM and robotics appear as examples of programs, not the headline. Sections: hero with video, What we do, Hands-on STEAM, promise line, Getting started, Partners, Get in touch.
 
 ## Design
 - Minimal product-page style (Apple / Square): centred hero, app-style icons, bento blocks, colour letter tiles, short copy.
 - Logo: `../brand/logo-original.png` as supplied; web cut-outs in `images/brand/`.
 - Colours: navy `#002E5D` and blue `#1D64D8` only (plus light blue `#4C8DF6`, sky `#BFD9FF`, ice `#EEF5FF`), on white. The logo's teal trail stays inside the logo artwork only.
-- Mascot: Pilot (`images/mascot/`), in the hero, the contact block and the footer.
+- No mascot or robot illustrations or icons (decision Dec 29, 2026). The favicon and link-preview image use the logo badge. Real photos of robotics builds and competitions are fine.
 - Type: Plus Jakarta Sans.
 - Motion is light: hero fade-in, hover lifts, and the video (muted, pauses when scrolled away). Everything stops for "reduce motion".
 
 ## Photos
 All photos are the society's own (supplied Nov 2026), resized, with phone metadata removed:
 `cat-mask.jpg`, `build-swing.jpg`, `build-creature.jpg`, `robotics-team.jpg`, and `event-banner.jpg` (not used on the page yet).
-Before publishing, confirm written consent: from the parents of the child in `cat-mask.jpg`, and from the people in `robotics-team.jpg`.
+Photo consent (the child in `cat-mask.jpg` and the people in `robotics-team.jpg`) confirmed December 2026.
 
 ## Video
 `video/bcyds-intro.mp4` (+ `.webm`, `poster.jpg`): 32 seconds, silent with on-screen text, made from the photos above. Re-render steps are in `../video-source/`.
